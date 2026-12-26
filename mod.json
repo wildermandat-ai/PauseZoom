@@ -1,0 +1,19 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "wilderman.pausezoom",
+	"name": "Pause Zoom",
+	"developer": "Wilderman",
+	"description": "Haz zoom y mueve la camara en el menu de pausa para ver las hitboxes.",
+	"dependencies": [
+		{
+			"id": "geode.node-ids",
+			"version": ">=v1.18.0",
+			"importance": "required"
+		}
+	]
+}
